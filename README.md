@@ -176,6 +176,6 @@ MIT License
 
 👤 Author
 
-Eddiegah
+Edmund Eric Gah
 
 GitHub: https://github.com/Eddiegah
