@@ -2,7 +2,7 @@
 
 # 📈 AI Trading Signal Generator
 
-> An end-to-end AI-powered trading system that uses an LSTM with Attention Mechanism to generate BUY, SELL, and HOLD signals from real stock market data, supported by technical indicators, backtesting, and a live interactive dashboard.
+> An end-to-end AI-powered trading system that uses an LSTM with Attention Mechanism to generate BUY, SELL, and HOLD signals from real stock market data, supported by technical indicators, backtesting, and a live interactive dashboard. Built from scratch.
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=flat-square&logo=python)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.12-EE4C2C?style=flat-square&logo=pytorch)
